@@ -1,0 +1,7 @@
+{
+  "name": "EcoVizinhança",
+  "description": "Uma plataforma gamificada que incentiva práticas sustentáveis em bairros brasileiros, conectando a comunidade em prol de um ambiente mais verde e limpo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
